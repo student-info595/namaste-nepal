@@ -1,0 +1,27 @@
+#message {
+  font-size: 48px;
+  display: none;
+  opacity: 0;
+  transition: opacity 2s ease-in;
+}
+#message.show {
+  display: block;
+  opacity: 1;
+}
+body {
+  background: url('himalayas.jpg') no-repeat center center fixed;
+  background-size: cover;
+  filter: brightness(0.8);
+}
+#message {
+  font-size: 48px;
+  display: none;
+  opacity: 0;
+  transition: opacity 2s ease-in; /* smooth fade */
+}
+
+#message.show {
+  display: block;
+  opacity: 1;
+}
+
